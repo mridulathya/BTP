@@ -59,8 +59,9 @@ class ModelHandler(object):
         if self.device:
             torch.cuda.manual_seed(seed)
 
-
+        print("dataset loading started")
         datasets = prepare_datasets(config)
+        print("dataset loading finished")
 
 
         # Prepare datasets
